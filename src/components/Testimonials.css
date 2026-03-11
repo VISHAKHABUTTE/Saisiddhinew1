@@ -1,0 +1,31 @@
+.testimonial-section {
+  background-color: #f8f9fa;
+}
+
+.testimonial-card {
+  background: #ffffff;
+  border-radius: 1rem;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+  padding: 2rem 1.5rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 35px rgba(0, 0, 0, 0.15);
+}
+
+.testimonial-text {
+  font-size: 1.05rem;
+  color: #555;
+  font-style: italic;
+  margin-bottom: 1rem;
+}
+
+.stars i {
+  margin: 0 2px;
+}
+
+.testimonial-icon i {
+  color: #0d6efd;
+}

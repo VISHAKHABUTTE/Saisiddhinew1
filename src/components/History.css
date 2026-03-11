@@ -1,0 +1,32 @@
+.history-table {
+  border-radius: 10px;
+  overflow: hidden;
+  width: 100%;
+}
+
+.history-table th,
+.history-table td {
+  vertical-align: middle;
+}
+
+.table-responsive {
+  overflow-x: auto;
+}
+
+@media (max-width: 768px) {
+  .history-table th,
+  .history-table td {
+    font-size: 0.95rem;
+  }
+}
+.btn-outline-primary {
+  font-size: 0.85rem;
+  padding: 0.3rem 0.8rem;
+  border-radius: 0.4rem;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.btn-outline-primary:hover {
+  background-color: #0d6efd;
+  color: #fff;
+}
